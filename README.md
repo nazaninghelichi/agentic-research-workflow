@@ -2,7 +2,7 @@
 
 A multi-agent system that generates a short research report on any topic through planning, tool-augmented research, writing, and editorial reflection.
 
-Built as part of the DeepLearning.AI **Agentic AI** course (C1M5 graded lab, 40/40).
+Built as part of the DeepLearning.AI **Agentic AI** course.
 
 ---
 
